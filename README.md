@@ -1,15 +1,15 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/flow-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/flow-light.svg">
-  <img src="assets/flow-dark.svg" width="100%" alt="Oussama Boukenze, développeur back-end Java">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/dev-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/dev-light.svg">
+  <img src="assets/dev-dark.svg" width="100%" alt="Oussama Boukenze, développeur back-end Java">
 </picture>
 
-<a href="https://oussamaboukenze.github.io"><img src="https://img.shields.io/badge/Portfolio-0E1525?style=flat-square&logo=githubpages&logoColor=19E08F" alt="Portfolio"></a>
-<a href="https://linkedin.com/in/oussama-boukenze"><img src="https://img.shields.io/badge/LinkedIn-0E1525?style=flat-square" alt="LinkedIn"></a>
-<a href="mailto:oussamaboukenzepro@gmail.com"><img src="https://img.shields.io/badge/Email-0E1525?style=flat-square&logo=gmail&logoColor=19E08F" alt="Email"></a>
-<img src="https://img.shields.io/badge/Casablanca-Maroc-0E1525?style=flat-square" alt="Casablanca, Maroc">
+<a href="https://oussamaboukenze.github.io"><img src="https://img.shields.io/badge/Portfolio-1F2126?style=flat-square&logo=githubpages&logoColor=F5BF1F" alt="Portfolio"></a>
+<a href="https://linkedin.com/in/oussama-boukenze"><img src="https://img.shields.io/badge/LinkedIn-1F2126?style=flat-square" alt="LinkedIn"></a>
+<a href="mailto:oussamaboukenzepro@gmail.com"><img src="https://img.shields.io/badge/Email-1F2126?style=flat-square&logo=gmail&logoColor=F5BF1F" alt="Email"></a>
+<img src="https://img.shields.io/badge/Casablanca-Maroc-1F2126?style=flat-square" alt="Casablanca, Maroc">
 
 </div>
 
