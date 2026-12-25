@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 44" role="img" aria-label="Microservices Spring Boot · Kafka, RabbitMQ, MQTT · Docker, Kubernetes, GitHub Actions">
-<clipPath id="c0"><rect x="135.0" y="0" height="44" width="330.0"><animate attributeName="width" dur="12s" repeatCount="indefinite" keyTimes="0.000;0.120;0.280;0.330;1.000" values="0.0;330.0;330.0;0.0;0.0"/></rect></clipPath>
-<text clip-path="url(#c0)" x="135.0" y="29" textLength="330.0" font-family="'JetBrains Mono',Consolas,Menlo,monospace" font-size="22" fill="#12A066">Microservices Spring Boot</text>
-<clipPath id="c1"><rect x="161.4" y="0" height="44" width="0.0"><animate attributeName="width" dur="12s" repeatCount="indefinite" keyTimes="0.000;0.333;0.453;0.613;0.663;1.000" values="0.0;0.0;277.2;277.2;0.0;0.0"/></rect></clipPath>
-<text clip-path="url(#c1)" x="161.4" y="29" textLength="277.2" font-family="'JetBrains Mono',Consolas,Menlo,monospace" font-size="22" fill="#12A066">Kafka, RabbitMQ, MQTT</text>
-<clipPath id="c2"><rect x="75.6" y="0" height="44" width="0.0"><animate attributeName="width" dur="12s" repeatCount="indefinite" keyTimes="0.000;0.667;0.787;0.947;1.000" values="0.0;0.0;448.8;448.8;0.0"/></rect></clipPath>
-<text clip-path="url(#c2)" x="75.6" y="29" textLength="448.8" font-family="'JetBrains Mono',Consolas,Menlo,monospace" font-size="22" fill="#12A066">Docker, Kubernetes, GitHub Actions</text>
-</svg>

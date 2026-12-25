@@ -1,14 +1,10 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-  <img src="assets/banner-dark.svg" width="100%" alt="Oussama Boukenze, développeur back-end Java et Spring Boot">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/city-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/city-light.svg">
+  <img src="assets/city-dark.svg" width="100%" alt="Oussama Boukenze, back-end Java et Spring Boot. Une ville 3D animée où les services échangent des messages autour de Kafka.">
 </picture>
-
-<br>
-
-<img src="assets/typing.svg" width="600" alt="Microservices Spring Boot, messagerie Kafka, RabbitMQ et MQTT, Docker, Kubernetes et GitHub Actions"><br><br>
 
 <a href="https://oussamaboukenze.github.io"><img src="https://img.shields.io/badge/Portfolio-0E1525?style=flat-square&logo=githubpages&logoColor=19E08F" alt="Portfolio"></a>
 <a href="https://linkedin.com/in/oussama-boukenze"><img src="https://img.shields.io/badge/LinkedIn-0E1525?style=flat-square" alt="LinkedIn"></a>
